@@ -8,10 +8,10 @@ This repository documents my progress in algorithmic problem-solving and data st
 
 | Difficulty | Problems Solved |
 |---|---:|
-| Easy | 1 |
+| Easy | 2 |
 | Medium | 0 |
 | Hard | 0 |
-| **Total** | **1** |
+| **Total** | **2** |
 
 ## Languages
 
