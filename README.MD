@@ -8,7 +8,7 @@ This repository documents my progress in algorithmic problem-solving and data st
 
 | Difficulty | Problems Solved |
 |---|---:|
-| Easy | 2 |
+| Easy | 1 |
 | Medium | 0 |
 | Hard | 0 |
 | **Total** | **1** |
