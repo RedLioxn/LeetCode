@@ -1,7 +1,7 @@
-def removeDuplicates(nums):
-    sorted_list = sorted(set(nums))
-    k = len(sorted_list)
+class Solution(object):
+    def removeDuplicates(self, nums):
+        sorted_list = sorted(set(nums))
+        k = len(sorted_list)
 
-    nums[:] = sorted_list
-
-    return k
+        nums[:] = sorted_list
+        return k
